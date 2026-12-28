@@ -1,6 +1,6 @@
 cask "rustpix" do
-  version "1.4.2"
-  sha256 "4fad46243038d336631bec61628318506102a53cf44bbd6520d08bc62f8fbc9a"
+  version "1.4.3"
+  sha256 "fc275342fb14d1e251d1c239b3c413650b5460809bcf9a795170f6297ef11352"
 
   url "https://github.com/ornlneutronimaging/rustpix/releases/download/v#{version}/rustpix-#{version}-macos-arm64.dmg"
   name "Rustpix"
